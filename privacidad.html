@@ -6,7 +6,7 @@
 <body><main>
 <a class="logo brand" href="./" translate="no" aria-label="Punto.">Punto<i>.</i></a>
 <h1>Política de privacidad</h1>
-<p class="small">Última actualización: 4 de diciembre de 2026</p>
+<p class="small">Última actualización: 17 de diciembre de 2026</p>
 
 <p class="lead"><span class="brand" translate="no">Punto<i>.</i></span> no recopila tus datos. No tenemos servidores propios, no usamos publicidad ni herramientas de análisis y no vendemos ni compartimos información con nadie.</p>
 
@@ -18,7 +18,7 @@
 
 <h2>Permisos que puede pedir la app</h2>
 <ul>
-<li><strong>Calendario:</strong> para mostrar tus eventos y guardar las juntas que programes. Todo se queda en tu iPhone y en tu calendario.</li>
+<li><strong>Calendario:</strong> para mostrar tus eventos de la app Calendario de Apple y guardar ahí las juntas que programes. Todo se queda en tu iPhone y en tu calendario.</li>
 <li><strong>Cámara:</strong> para escanear notas y convertirlas en tareas. El texto se lee dentro de tu iPhone; las fotos no se envían a ningún lado.</li>
 <li><strong>Contactos:</strong> solo cuando eliges a quién invitar a un proyecto compartido, para buscar su cuenta de iCloud.</li>
 <li><strong>Notificaciones:</strong> para recordarte tus tareas y juntas.</li>
@@ -29,8 +29,39 @@
 <h2>Proyectos compartidos</h2>
 <p>Si compartes un proyecto, las personas que invites verán ese proyecto y sus tareas a través de iCloud. Puedes dejar de compartirlo en cualquier momento.</p>
 
-<h2>Google (opcional)</h2>
-<p>Si decides conectar tu cuenta de Google para crear sesiones con Meet, <span class="brand" translate="no">Punto<i>.</i></span> habla directamente con Google desde tu iPhone o tu navegador, solo para crear y leer esos eventos. En el iPhone, la llave de acceso se guarda en el llavero y puedes desconectarla desde Ajustes de <span class="brand" translate="no">Punto<i>.</i></span>.</p>
+<h2 id="google">Google Calendar y Meet (opcional)</h2>
+<p>Conectar tu cuenta de Google es opcional. Solo sirve para crear <strong>sesiones con Google Meet</strong>: <span class="brand" translate="no">Punto<i>.</i></span> pone la sesión en tu Google Calendar con su enlace de Meet, y Google manda la invitación por correo a las personas que agregues.</p>
+<h3>Qué permisos pide</h3>
+<ul>
+<li><strong>Tu correo de Google</strong> (<code>openid</code> y <code>email</code>): para mostrarte en Ajustes con qué cuenta estás conectada.</li>
+<li><strong>Ver y editar los eventos de tus calendarios</strong> (<code>calendar.events</code>): para crear la sesión con su enlace de Meet en tu calendario principal y, si la borras desde <span class="brand" translate="no">Punto<i>.</i></span> en el iPhone, quitarla también de Google Calendar.</li>
+</ul>
+<h3>Qué datos usa y para qué</h3>
+<ul>
+<li>Al crear una sesión, <span class="brand" translate="no">Punto<i>.</i></span> manda a Google lo que tú escribes: título, notas, día y hora, recordatorio y los correos de tus invitados.</li>
+<li>De la respuesta de Google guarda una copia de esa sesión (título, horario, enlace de Meet, enlace al evento y correos de los invitados con su respuesta) para mostrarla en tu agenda.</li>
+<li><span class="brand" translate="no">Punto<i>.</i></span> <strong>no lee el resto de tu calendario</strong>, tus correos ni tus contactos de Google. Solo toca los eventos que tú creas desde <span class="brand" translate="no">Punto<i>.</i></span></li>
+</ul>
+<h3>Dónde se guardan</h3>
+<ul>
+<li>La conexión ocurre directamente entre tu iPhone o tu navegador y Google. <strong>No pasa por servidores nuestros</strong>; no tenemos ninguno.</li>
+<li>La copia de cada sesión se guarda en tu iPhone y en tu propia cuenta de iCloud, junto con tus demás juntas.</li>
+<li>La llave de acceso de Google se guarda en el llavero del iPhone. En la web vive solo en esa pestaña del navegador y vence en una hora.</li>
+</ul>
+<h3>Con quién se comparte</h3>
+<p>Con nadie. No vendemos, no usamos para publicidad y no transferimos los datos que recibimos de Google. Las personas que invitas reciben la invitación de Google, como en cualquier evento de Google Calendar. Si la sesión está en un proyecto compartido, quienes estén en ese proyecto la ven en su agenda.</p>
+<h3>Cómo desconectarla y borrar tus datos</h3>
+<ul>
+<li>En <span class="brand" translate="no">Punto<i>.</i></span>: Ajustes › Google Meet › <em>Desconectar</em>. Eso le pide a Google cancelar el permiso y borra la llave de tu iPhone o navegador.</li>
+<li>También puedes quitar el acceso en <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>Para borrar una sesión, bórrala en <span class="brand" translate="no">Punto<i>.</i></span> en el iPhone (se quita también de Google Calendar) o en Google Calendar. Si borras <span class="brand" translate="no">Punto<i>.</i></span> y sus datos de iCloud, se borran todas las copias.</li>
+</ul>
+<p>El uso y la transferencia que hace <span class="brand" translate="no">Punto<i>.</i></span> de la información recibida de las API de Google cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de las API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+<section lang="en" class="translation">
+<h3>Google user data (English summary)</h3>
+<p>Connecting a Google account is optional and is used only to create Google Meet sessions. Punto. requests <code>openid</code>, <code>email</code> (to show which account is connected) and <code>calendar.events</code> (to create the session with its Meet link in the user’s primary calendar, invite the guests the user adds, and delete that event if the user deletes it in the Punto. iPhone app). Punto. does not read other calendar events, email or contacts. All requests go directly from the user’s device or browser to Google; we operate no servers. A copy of each session the user creates is stored on the device and in the user’s own iCloud account. Access tokens are kept in the iOS Keychain or, on the web, in the browser tab for up to one hour. Google user data is not sold, used for advertising, or transferred to anyone. Users can disconnect in Settings › Google Meet (which revokes the token) or at myaccount.google.com/permissions. Punto.’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+</section>
 
 <h2>Niños</h2>
 <p><span class="brand" translate="no">Punto<i>.</i></span> no está dirigida a menores de 13 años ni recopila información de ellos.</p>
@@ -39,7 +70,7 @@
 <p>Si esta política cambia, publicaremos la nueva versión en esta página con su fecha.</p>
 
 <h2>Contacto</h2>
-<p>Dudas sobre privacidad: escríbenos en <a href="https://github.com/oscorexcode/punto-ayuda/issues">la página de ayuda</a>.</p>
+<p>Dudas sobre privacidad o para pedir que borremos algo: escríbenos en <a href="https://github.com/oscorexcode/punto-ayuda/issues">la página de ayuda</a>.</p>
 
 <hr>
 <nav><a href="./">Ayuda</a><a href="privacidad.html">Privacidad</a><a href="https://oscorexcode.github.io/punto-web/"><span class="brand" translate="no">Punto<i>.</i></span> en la web</a></nav>
